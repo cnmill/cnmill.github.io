@@ -1,0 +1,16 @@
+# Hugo 构建产物
+/public/
+/resources/
+/.hugo_build.lock
+.hugo_build.lock
+
+# 主题缓存（可选：若希望 CI 从 Git 拉取主题可删除本项）
+/themes/*/resources/
+
+# macOS
+.DS_Store
+
+# 编辑器
+.vscode/
+.idea/
+*.swp

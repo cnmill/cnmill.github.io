@@ -1,0 +1,127 @@
+baseURL = "https://example.com/"
+locale = "zh-cn"
+defaultContentLanguage = "zh-cn"
+title = "运维老张的笔记本"
+theme = "PaperMod"
+enableRobotsTXT = true
+enableEmoji = true
+hasCJKLanguage = true
+
+# GitHub Pages 项目站点请把 baseURL 改为 https://<username>.github.io/<repo>/
+# 若仓库名为 <username>.github.io，则保持 https://<username>.github.io/
+
+paginate = 10
+summaryLength = 0
+buildDrafts = false
+buildFuture = false
+canonifyURLs = false
+
+[params]
+  env = "production"
+  description = "SRE 实践 · 运维架构 · AI 探索 · 投资思考"
+  author = "老张"
+  DateFormat = "2006-01-02"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = false
+  disableScrollToTop = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = true
+  tocopen = false
+  comments = false
+
+  [params.assets]
+    disableHLJS = false
+    favicon = "/favicon.ico"
+    disableFingerprinting = false
+
+  [params.label]
+    text = "老张"
+    icon = "/avatar.png"
+    iconHeight = 32
+
+  [params.homeInfoParams]
+    Title = "你好，我是老张"
+    Content = """
+一个具备工程思维的技术实践者。
+
+**SRE / 运维架构** —— 相信系统要靠可观测性、自动化与容量规划说话，而不是靠人肉运维和祈祷。
+
+**AI 探索** —— 把大模型当成新的工程工具，在实践中验证它能做什么、不能做什么。
+
+**投资思考** —— 用投资思维理解商业与价值，关注长期主义与复利。
+"""
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/yourname"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.editPost]
+    URL = "https://github.com/yourname/y-bolg/edit/main/content/"
+    Text = "编辑此页"
+    appendFilePath = true
+
+[menu]
+  [[menu.main]]
+    identifier = "sre"
+    name = "SRE 与架构"
+    url = "/sre/"
+    weight = 10
+  [[menu.main]]
+    identifier = "ai"
+    name = "AI 探索"
+    url = "/ai/"
+    weight = 20
+  [[menu.main]]
+    identifier = "invest"
+    name = "投资随笔"
+    url = "/invest/"
+    weight = 30
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 40
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 50
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 60
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNos = false
+    style = "github"
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[services]
+  [services.googleAnalytics]
+    ID = ""
