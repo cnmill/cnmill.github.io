@@ -2,7 +2,7 @@
 title: "可观测性不是买三个产品：从告警疲劳到根因定位的工程路径"
 date: 2026-11-24T10:30:00+08:00
 draft: false
-author: "老张"
+author: "eagle.yu"
 tags: ["可观测性", "OpenTelemetry", "Prometheus", "故障排查"]
 categories: ["SRE 与架构"]
 description: "Metrics、Logging、Tracing 三件套都买了，故障时还是靠猜。问题在于数据之间没有关联，而不是数据不够。"

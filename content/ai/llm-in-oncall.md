@@ -2,7 +2,7 @@
 title: "我把大模型接进了运维值班：哪些场景真的省事了"
 date: 2026-11-15T14:00:00+08:00
 draft: false
-author: "老张"
+author: "eagle.yu"
 tags: ["AI", "LLM", "运维", "Agent"]
 categories: ["AI 探索"]
 description: "不吹不黑，记录 LLM 在告警聚合、日志检索、Runbook 生成三个场景的实际效果，以及它在哪些地方完全不可靠。"

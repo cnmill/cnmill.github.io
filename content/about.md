@@ -1,7 +1,7 @@
 ---
 title: "关于我"
 date: 2026-12-03
-author: "老张"
+author: "eagle.yu"
 showToc: false
 hidemeta: true
 comments: false
@@ -11,6 +11,8 @@ ShowWordCount: false
 ---
 
 ## 我是谁
+
+我是 **eagle.yu**，网名**柚子鱼**。
 
 一个具备工程思维的技术实践者。
 
@@ -43,7 +45,7 @@ ShowWordCount: false
 
 ## 联系我
 
-- GitHub：[yourname](https://github.com/yourname)
-- 邮箱：you@example.com
+- GitHub：[eagle-yu](https://github.com/eagle-yu)
+- 邮箱：ealge.yu@gmail.com
 
 > 本站由 Hugo + PaperMod 驱动，托管于 GitHub Pages。

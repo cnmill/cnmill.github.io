@@ -2,7 +2,7 @@
 title: "{{ replace .File.ContentBaseName "-" " " | title }}"
 date: {{ .Date }}
 draft: true
-author: "老张"
+author: "eagle.yu"
 tags: []
 categories: []
 description: ""

@@ -2,7 +2,7 @@
 title: "SLO 不是 KPI：如何让稳定性目标真正驱动工程决策"
 date: 2026-12-01T09:00:00+08:00
 draft: false
-author: "老张"
+author: "eagle.yu"
 tags: ["SRE", "SLO", "错误预算", "可观测性"]
 categories: ["SRE 与架构"]
 description: "很多团队的 SLO 最后变成了挂在看板上的数字。这篇文章讲讲 SLO 该怎么定、错误预算该怎么用，以及它为什么必须和变更流程绑定。"

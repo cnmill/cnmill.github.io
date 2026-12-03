@@ -1,7 +1,7 @@
 baseURL = "https://example.com/"
 locale = "zh-cn"
 defaultContentLanguage = "zh-cn"
-title = "运维老张的笔记本"
+title = "柚子鱼的笔记本"
 theme = "PaperMod"
 enableRobotsTXT = true
 enableEmoji = true
@@ -19,7 +19,7 @@ canonifyURLs = false
 [params]
   env = "production"
   description = "SRE 实践 · 运维架构 · AI 探索 · 投资思考"
-  author = "老张"
+  author = "eagle.yu"
   DateFormat = "2006-01-02"
   defaultTheme = "auto"
   disableThemeToggle = false
@@ -45,12 +45,12 @@ canonifyURLs = false
     disableFingerprinting = false
 
   [params.label]
-    text = "老张"
+    text = "柚子鱼"
     icon = "/avatar.png"
     iconHeight = 32
 
   [params.homeInfoParams]
-    Title = "你好，我是老张"
+    Title = "你好，我是柚子鱼"
     Content = """
 一个具备工程思维的技术实践者。
 
@@ -63,13 +63,13 @@ canonifyURLs = false
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.com/yourname"
+    url = "https://github.com/eagle-yu"
   [[params.socialIcons]]
     name = "rss"
     url = "/index.xml"
 
   [params.editPost]
-    URL = "https://github.com/yourname/y-bolg/edit/main/content/"
+    URL = "https://github.com/eagle-yu/y-bolg/edit/main/content/"
     Text = "编辑此页"
     appendFilePath = true
 
