@@ -1,0 +1,36 @@
+# 项目长期记忆 — y-bolg
+
+## 项目性质
+个人技术博客仓库，Hugo 静态站点，最终托管于 GitHub Pages 作为个人主页。
+
+## 人设定位（写文章的出发点）
+具备工程思维的技术实践者：用 AI 探索新技术，用投资思维理解商业与价值。
+三个内容支柱：
+- **SRE / 运维架构** —— 稳定性、可观测性、自动化、容量与成本
+- **AI 探索** —— 把大模型当工程工具，验证边界而非吹捧
+- **投资随笔** —— 用投资思维理解商业与价值（声明不构成投资建议）
+
+## 技术栈与约定
+- Hugo 0.171+ / PaperMod v8（theme 为 git submodule）
+- 语言 zh-cn；站点配置集中在 `hugo.toml`
+- 部署：GitHub Actions → GitHub Pages
+- 目录约定：`content/{sre,ai,invest}/` 存文章，`layouts/` 覆盖主题模板，`assets/css/extended/custom.css` 存自定义样式
+
+## 写作风格约定
+参考 `content/sre/slo-error-budget.md` 等示例文章：
+1. 开头用一个具体场景/痛点切入，而不是定义概念
+2. 正文用表格、代码块、PromQL/命令等具体形式落地
+3. 结尾给出「判断标准」或「清单」，而不是泛泛总结
+4. 明确写出方法的**不适用边界**（如 AI 不可靠的场景、投资的纪律约束）
+
+## 注意事项
+- Hugo 0.171：`languageCode` 已废弃，用 `locale`
+- `params.socialIcons` 用数组表语法，不要嵌套子表
+- 改 `hugo.toml` 的 `baseURL` 时注意 GitHub Pages 项目站点需要带仓库路径后缀
+
+## 常用命令
+```bash
+hugo server -D --buildDrafts     # 本地预览 :1313
+hugo new content sre/<name>.md   # 新文章
+hugo --gc --minify               # 生产构建
+```
