@@ -124,7 +124,8 @@ if ! hugo --gc --minify --cleanDestinationDir >"$BUILD_LOG" 2>&1; then
   die "构建失败，已中止部署"
 fi
 
-PAGES="$(grep -o 'Pages *│ *[0-9]*' "$BUILD_LOG" | grep -o '[0-9]*' | head -1 || echo '?')"
+PAGES="$(sed -n 's/.*Pages[^0-9]*\([0-9][0-9]*\).*/\1/p' "$BUILD_LOG" | head -1)"
+PAGES="${PAGES:-?}"
 ok "构建通过（${PAGES} 个页面）"
 
 if [[ $DRY_RUN -eq 1 ]]; then
