@@ -14,3 +14,6 @@
 .vscode/
 .idea/
 *.swp
+
+# 部署脚本状态（冷却期时间戳）
+/.deploy/

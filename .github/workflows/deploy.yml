@@ -1,9 +1,17 @@
 name: Deploy to GitHub Pages
 
+# 手动部署专用：push 代码不会触发部署，避免频繁发布。
+# 触发方式（二选一）：
+#   1. 本地执行 ./deploy.sh
+#   2. GitHub 仓库 → Actions → Deploy to GitHub Pages → Run workflow
 on:
-  push:
-    branches: ["main"]
   workflow_dispatch:
+    inputs:
+      reason:
+        description: "部署原因（可选，仅用于记录）"
+        required: false
+        default: "manual deploy"
+        type: string
 
 permissions:
   contents: read
@@ -21,6 +29,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: 记录触发信息
+        run: |
+          echo "触发者: ${{ github.actor }}"
+          echo "原因: ${{ inputs.reason }}"
+          echo "提交: ${{ github.sha }}"
+
       - name: Checkout
         uses: actions/checkout@v4
         with:
