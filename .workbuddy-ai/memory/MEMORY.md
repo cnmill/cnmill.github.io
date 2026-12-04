@@ -3,6 +3,13 @@
 ## 项目性质
 个人技术博客仓库，Hugo 静态站点，最终托管于 GitHub Pages 作为个人主页。
 
+## 身份与地址（固定信息）
+- 署名 / git 用户名：`eagle.yu`，git email：`ealge.yu@gmail.com`
+- 中文网名 / 站点品牌：**柚子鱼**（站点标题「柚子鱼的笔记本」，logo 显示「柚子鱼」）
+- GitHub 主页：**https://github.com/cnmill**
+- 仓库：`git@github.com:cnmill/cnmill.github.io.git`（用户主页仓库）
+- 站点地址：**https://cnmill.github.io/**
+
 ## 人设定位（写文章的出发点）
 具备工程思维的技术实践者：用 AI 探索新技术，用投资思维理解商业与价值。
 三个内容支柱：
@@ -26,7 +33,7 @@
 ## 注意事项
 - Hugo 0.171：`languageCode` 已废弃，用 `locale`
 - `params.socialIcons` 用数组表语法，不要嵌套子表
-- 改 `hugo.toml` 的 `baseURL` 时注意 GitHub Pages 项目站点需要带仓库路径后缀
+- 改 `hugo.toml` 的 `baseURL` 时注意：本项目是用户主页仓库（`cnmill.github.io`），baseURL 为 `https://cnmill.github.io/`，**不带**仓库路径后缀
 
 ## 常用命令
 ```bash

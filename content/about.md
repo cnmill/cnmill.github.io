@@ -45,7 +45,7 @@ ShowWordCount: false
 
 ## 联系我
 
-- GitHub：[eagle-yu](https://github.com/eagle-yu)
+- GitHub：[cnmill](https://github.com/cnmill)
 - 邮箱：ealge.yu@gmail.com
 
 > 本站由 Hugo + PaperMod 驱动，托管于 GitHub Pages。

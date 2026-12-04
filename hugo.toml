@@ -1,4 +1,4 @@
-baseURL = "https://example.com/"
+baseURL = "https://cnmill.github.io/"
 locale = "zh-cn"
 defaultContentLanguage = "zh-cn"
 title = "柚子鱼的笔记本"
@@ -7,8 +7,8 @@ enableRobotsTXT = true
 enableEmoji = true
 hasCJKLanguage = true
 
-# GitHub Pages 项目站点请把 baseURL 改为 https://<username>.github.io/<repo>/
-# 若仓库名为 <username>.github.io，则保持 https://<username>.github.io/
+# 仓库为 cnmill.github.io（用户主页仓库），站点根路径即 https://cnmill.github.io/
+# 若改为项目站点（如 cnmill.github.io/blog），baseURL 需带仓库路径后缀
 
 paginate = 10
 summaryLength = 0
@@ -63,13 +63,13 @@ canonifyURLs = false
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.com/eagle-yu"
+    url = "https://github.com/cnmill"
   [[params.socialIcons]]
     name = "rss"
     url = "/index.xml"
 
   [params.editPost]
-    URL = "https://github.com/eagle-yu/y-bolg/edit/main/content/"
+    URL = "https://github.com/cnmill/cnmill.github.io/edit/main/content/"
     Text = "编辑此页"
     appendFilePath = true
 
