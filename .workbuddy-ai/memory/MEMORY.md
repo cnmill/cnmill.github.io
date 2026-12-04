@@ -20,8 +20,16 @@
 ## 技术栈与约定
 - Hugo 0.171+ / PaperMod v8（theme 为 git submodule）
 - 语言 zh-cn；站点配置集中在 `hugo.toml`
-- 部署：GitHub Actions → GitHub Pages
+- **部署：手动触发，push 不自动部署**（用户要求，防止频繁发布）
 - 目录约定：`content/{sre,ai,invest}/` 存文章，`layouts/` 覆盖主题模板，`assets/css/extended/custom.css` 存自定义样式
+
+## 部署机制（重要）
+- `.github/workflows/deploy.yml` 仅保留 `workflow_dispatch`，**已移除 push 触发**
+- `deploy.sh` 为部署钩子：环境检查 → 分支/工作区/远程同步校验 → 5 分钟冷却期 → 本地构建校验 → `gh workflow run` 触发
+- 前置依赖：`gh auth login`（当前未登录，首次部署前需执行）
+- 支持 `--dry-run`（只构建）、`--force`（跳过冷却期）
+- `.deploy/last-deploy` 存冷却期时间戳，已加入 .gitignore
+- 非交互环境（无 TTY）自动取消确认，避免阻塞
 
 ## 写作风格约定
 参考 `content/sre/slo-error-budget.md` 等示例文章：
@@ -40,4 +48,6 @@
 hugo server -D --buildDrafts     # 本地预览 :1313
 hugo new content sre/<name>.md   # 新文章
 hugo --gc --minify               # 生产构建
+./deploy.sh "原因"                # 手动部署（push 不会自动部署）
+./deploy.sh --dry-run            # 只校验构建
 ```

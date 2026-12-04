@@ -38,23 +38,40 @@ Archetype 已预置标题、日期、作者、标签、分类及 `<!--more-->` �
 
 ### 发布流程
 
+**部署是手动的**——push 代码只更新仓库，不会触发部署，避免频繁发布。
+
 ```bash
+# 1. 提交并推送代码
 git add -A
 git commit -m "post: 新文章标题"
 git push origin main
+
+# 2. 显式触发部署
+./deploy.sh "新文章：xxx"
 ```
 
-push 后 GitHub Actions 会自动构建并部署到 GitHub Pages（见 `.github/workflows/deploy.yml`）。
+`deploy.sh` 会依次做：环境检查 → 分支/工作区/远程同步校验 → 冷却期检查 → 本地构建校验 → 触发 GitHub Actions 部署。
+
+| 命令 | 说明 |
+| --- | --- |
+| `./deploy.sh` | 部署当前 HEAD |
+| `./deploy.sh "原因"` | 附带部署原因（记录在 Actions 日志里） |
+| `./deploy.sh --dry-run` | 只做构建校验，不触发部署 |
+| `./deploy.sh --force` | 跳过 5 分钟冷却期 |
+
+**前置条件**：`gh` 已登录（`gh auth login`）。冷却期设为 5 分钟，防止连续误触发。
+
+也可以在 GitHub 仓库 → Actions → Deploy to GitHub Pages → **Run workflow** 手动触发。
 
 ## 首次配置清单
 
-推送前请修改以下占位内容：
+配置已按 `cnmill` / `eagle.yu` / 柚子鱼 填好，仅需按需调整：
 
-- [ ] `hugo.toml` → `baseURL` 改为 `https://<username>.github.io/`
-- [ ] `hugo.toml` → `params.socialIcons` 里的 GitHub 链接
-- [ ] `hugo.toml` → `params.editPost.URL` 里的仓库地址
-- [ ] `hugo.toml` → `title` / `params.description` / `params.author`
-- [ ] `content/about.md` → 联系方式与个人介绍
+- [x] `hugo.toml` → `baseURL` = `https://cnmill.github.io/`
+- [x] `hugo.toml` → `params.socialIcons` 指向 `github.com/cnmill`
+- [x] `hugo.toml` → `params.editPost.URL` 指向 `cnmill/cnmill.github.io`
+- [x] `hugo.toml` → `title` / `params.author`
+- [ ] `content/about.md` → 按需补充个人经历
 - [ ] `static/avatar.png`、`static/favicon.ico` → 换成自己的头像
 
 ## 目录结构
